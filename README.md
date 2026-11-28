@@ -4,6 +4,65 @@
 
 ---
 
+## Tampilan Aplikasi
+
+### 1. Autentikasi
+#### Halaman Login
+![Halaman Login](docs/screenshots/login-1280.png)
+
+---
+
+### 2. Menu Utama
+#### Dashboard
+![Halaman Dashboard](docs/screenshots/laporan-kerusakan.png)
+
+---
+
+### 3. Data Master
+#### Daftar Barang
+![Daftar Barang](docs/screenshots/products-index-1280.png)
+
+#### Tambah Barang
+![Tambah Barang](docs/screenshots/products-create-1280.png)
+
+---
+
+### 4. Transaksi
+#### Daftar Barang Masuk
+![Daftar Barang Masuk](docs/screenshots/stock-ins-index-1280.png)
+
+#### Tambah Barang Masuk
+![Tambah Barang Masuk](docs/screenshots/stock-ins-create-1280.png)
+
+#### Detail Barang Masuk
+![Detail Barang Masuk](docs/screenshots/stock-ins-show-1280.png)
+
+---
+
+### 5. Laporan
+#### Laporan Stok
+![Laporan Stok](docs/screenshots/reports-stok-1280.png)
+
+#### Laporan Barang Masuk
+![Laporan Barang Masuk](docs/screenshots/reports-masuk-1280.png)
+
+#### Laporan Barang Keluar
+![Laporan Barang Keluar](docs/screenshots/reports-keluar-1280.png)
+
+#### Laporan Stok Minimum
+![Laporan Stok Minimum](docs/screenshots/reports-minimum-1280.png)
+
+---
+
+### 6. Halaman Error
+#### Error 403 (Akses Ditolak)
+![Error 403](docs/screenshots/error-403-1280.png)
+
+#### Error 404 (Halaman Tidak Ditemukan)
+![Error 404](docs/screenshots/error-404-1280.png)
+
+---
+
 ## 1. Fitur Utama
 
 - **Autentikasi & Otorisasi Berbasis Peran (`spatie/laravel-permission`)**:
