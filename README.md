@@ -6,60 +6,63 @@
 
 ## Tampilan Aplikasi
 
-### 1. Autentikasi
-#### Halaman Login
-![Halaman Login](docs/screenshots/login-1280.png)
+### Halaman Login
+![Halaman Login](docs/screenshots/login.png)
 
 ---
 
-### 2. Menu Utama
+### MENU
 #### Dashboard
-![Halaman Dashboard](docs/screenshots/laporan-kerusakan.png)
+![Dashboard](docs/screenshots/dashboard.png)
 
 ---
 
-### 3. Data Master
-#### Daftar Barang
-![Daftar Barang](docs/screenshots/products-index-1280.png)
+### DATA MASTER
+#### Barang
+![Barang](docs/screenshots/barang.png)
 
-#### Tambah Barang
-![Tambah Barang](docs/screenshots/products-create-1280.png)
+#### Kategori
+![Kategori](docs/screenshots/kategori.png)
 
----
+#### Satuan
+![Satuan](docs/screenshots/satuan.png)
 
-### 4. Transaksi
-#### Daftar Barang Masuk
-![Daftar Barang Masuk](docs/screenshots/stock-ins-index-1280.png)
-
-#### Tambah Barang Masuk
-![Tambah Barang Masuk](docs/screenshots/stock-ins-create-1280.png)
-
-#### Detail Barang Masuk
-![Detail Barang Masuk](docs/screenshots/stock-ins-show-1280.png)
+#### Supplier
+![Supplier](docs/screenshots/supplier.png)
 
 ---
 
-### 5. Laporan
-#### Laporan Stok
-![Laporan Stok](docs/screenshots/reports-stok-1280.png)
+### TRANSAKSI
+#### Barang Masuk
+![Barang Masuk](docs/screenshots/barang-masuk.png)
 
-#### Laporan Barang Masuk
-![Laporan Barang Masuk](docs/screenshots/reports-masuk-1280.png)
+#### Barang Keluar
+![Barang Keluar](docs/screenshots/barang-keluar.png)
 
-#### Laporan Barang Keluar
-![Laporan Barang Keluar](docs/screenshots/reports-keluar-1280.png)
-
-#### Laporan Stok Minimum
-![Laporan Stok Minimum](docs/screenshots/reports-minimum-1280.png)
+#### Kartu Stok
+![Kartu Stok](docs/screenshots/kartu-stok.png)
 
 ---
 
-### 6. Halaman Error
+### LAPORAN
+#### Laporan
+![Laporan](docs/screenshots/laporan.png)
+
+---
+
+### PENGATURAN
+#### Pengguna
+![Pengguna](docs/screenshots/pengguna.png)
+
+#### Profil Saya
+![Profil Saya](docs/screenshots/profil.png)
+
+### Halaman Error
 #### Error 403 (Akses Ditolak)
-![Error 403](docs/screenshots/error-403-1280.png)
+![Error 403](docs/screenshots/eror-403.png)
 
 #### Error 404 (Halaman Tidak Ditemukan)
-![Error 404](docs/screenshots/error-404-1280.png)
+![Error 404](docs/screenshots/eror-404.png)
 
 ---
 
